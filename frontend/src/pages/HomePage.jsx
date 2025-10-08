@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import axios from 'axios';
 import Spline from '@splinetool/react-spline';
 import { Rocket, Globe, Star, Mail, Phone, MapPin, Clock, Send, ArrowRight } from 'lucide-react';
 import { reviews, contactInfo, galleryImages } from '../mock';
@@ -8,6 +9,9 @@ import { Textarea } from '../components/ui/textarea';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { toast } from 'sonner';
 
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
+
 const HomePage = () => {
   const [contactForm, setContactForm] = useState({
     name: '',
@@ -16,17 +20,50 @@ const HomePage = () => {
   });
 
   const [newsletterEmail, setNewsletterEmail] = useState('');
+  const [isSubmittingContact, setIsSubmittingContact] = useState(false);
+  const [isSubmittingNewsletter, setIsSubmittingNewsletter] = useState(false);
 
-  const handleContactSubmit = (e) => {
+  const handleContactSubmit = async (e) => {
     e.preventDefault();
-    toast.success('Message sent! We will get back to you soon.');
-    setContactForm({ name: '', email: '', message: '' });
+    setIsSubmittingContact(true);
+    
+    try {
+      const response = await axios.post(`${API}/contact`, contactForm);
+      
+      if (response.data.success) {
+        toast.success(response.data.message);
+        setContactForm({ name: '', email: '', message: '' });
+      }
+    } catch (error) {
+      console.error('Contact form error:', error);
+      toast.error(error.response?.data?.detail || 'Failed to send message. Please try again.');
+    } finally {
+      setIsSubmittingContact(false);
+    }
   };
 
-  const handleNewsletterSubmit = (e) => {
+  const handleNewsletterSubmit = async (e) => {
     e.preventDefault();
-    toast.success('Successfully subscribed to newsletter!');
-    setNewsletterEmail('');
+    setIsSubmittingNewsletter(true);
+    
+    try {
+      const response = await axios.post(`${API}/newsletter/subscribe`, {
+        email: newsletterEmail
+      });
+      
+      if (response.data.success) {
+        toast.success(response.data.message);
+        setNewsletterEmail('');
+      } else {
+        toast.info(response.data.message);
+        setNewsletterEmail('');
+      }
+    } catch (error) {
+      console.error('Newsletter subscription error:', error);
+      toast.error(error.response?.data?.detail || 'Failed to subscribe. Please try again.');
+    } finally {
+      setIsSubmittingNewsletter(false);
+    }
   };
 
   const handleInputChange = (e) => {
