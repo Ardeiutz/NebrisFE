@@ -333,8 +333,8 @@ const HomePage = () => {
                 required
                 className="newsletter-input"
               />
-              <button type="submit" className="btn-primary">
-                Subscribe
+              <button type="submit" className="btn-primary" disabled={isSubmittingNewsletter}>
+                {isSubmittingNewsletter ? 'Subscribing...' : 'Subscribe'}
                 <Send size={20} />
               </button>
             </form>
