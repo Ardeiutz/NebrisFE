@@ -1,45 +1,46 @@
 export const reviews = [
   {
     id: 1,
-    name: "Sarah Mitchell",
-    role: "Space Enthusiast",
+    name: "Raluca Muntean",
+    role: "Pasionat de spațiu",
     rating: 5,
-    text: "The take-off simulation was absolutely breathtaking! I felt like I was actually leaving Earth. The attention to detail is incredible.",
+    text: "Simularea de decolare a fost absolut uimitoare! M-am simțit ca și cum chiar părăseam Pământul. Atenția la detalii este incredibilă.",
     date: "2024-01-15"
   },
   {
     id: 2,
-    name: "Marcus Chen",
-    role: "Engineering Student",
+    name: "Cristian Valentin",
+    role: "Student la inginerie",
     rating: 5,
-    text: "As an aerospace engineering student, I was blown away by the accuracy of the simulator. This is the closest you can get to real space travel without leaving the ground.",
+    text: "Fiind student la inginerie aerospațială, am fost impresionat de acuratețea simulatorului. Aceasta e cea mai apropiată experiență de călătoria spațială reală fără să părăsești solul.",
     date: "2024-01-20"
   },
   {
     id: 3,
-    name: "Emily Rodriguez",
-    role: "Adventure Seeker",
+    name: "Anca Dobrescu",
+    role: "Căutător de aventuri",
     rating: 5,
-    text: "The Premium package was worth every euro! Exploring distant galaxies felt so real. My kids absolutely loved it too!",
+    text: "Pachetul Premium a meritat fiecare euro! Explorarea galaxiilor îndepărtate a fost incredibil de realistă. Copiii mei s-au bucurat la fel de mult!",
     date: "2024-02-01"
   },
   {
     id: 4,
-    name: "David Thompson",
-    role: "Astronomy Teacher",
+    name: "Vlad Chiec",
+    role: "Profesor de Astronomie",
     rating: 5,
-    text: "I brought my entire class here for the Advanced Space Explorer experience. Educational and thrilling! Highly recommend for anyone interested in space.",
+    text: "Am adus întreaga mea clasă pentru experiența Advanced Space Explorer. A fost educativ și captivant! Recomand cu căldură oricui este pasionat de spațiu.",
     date: "2024-02-10"
   }
 ];
 
 export const contactInfo = {
-  address: "42 Nebula Boulevard, Space District, Amsterdam 1012 AB, Netherlands",
-  phone: "+31 20 123 4567",
-  email: "info@nebristravel.space",
+  address: "Str. Ion Barbu nr. 12, et. 2, Sector 2, București, România",
+  phone: "+40 722 123 456",
+  email: "contact@nebris.ro",
   hours: {
-    weekdays: "Monday - Friday: 10:00 AM - 8:00 PM",
-    weekend: "Saturday - Sunday: 11:00 AM - 9:00 PM"
+    weekdays: "Luni-Vineri: 10:00 - 20:00",
+    saturday: "Sâmbătă: 11:00 - 19:00",
+    sunday: "Duminică: 12:00 - 16:00"
   }
 };
 

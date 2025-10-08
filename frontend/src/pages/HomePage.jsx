@@ -83,11 +83,11 @@ const HomePage = () => {
           />
         </div>
         <nav className="dark-nav">
-          <a href="#home" className="dark-nav-link">Home</a>
-          <a href="#simulators" className="dark-nav-link">Simulators</a>
-          <a href="#pricing" className="dark-nav-link">Pricing</a>
+          <a href="#home" className="dark-nav-link">Acasă</a>
+          <a href="#simulators" className="dark-nav-link">Simulatoare</a>
+          <a href="#pricing" className="dark-nav-link">Prețuri</a>
           <a href="#media" className="dark-nav-link">Media</a>
-          <a href="#reviews" className="dark-nav-link">Reviews</a>
+          <a href="#reviews" className="dark-nav-link">Recenzii</a>
           <a href="#contact" className="dark-nav-link">Contact</a>
         </nav>
       </header>
@@ -101,16 +101,16 @@ const HomePage = () => {
               <span className="gradient-text">The Stars</span>
             </h1>
             <p className="body-large" style={{ color: 'rgba(255, 255, 255, 0.85)', marginTop: '24px', maxWidth: '600px' }}>
-              Experience the thrill of space exploration with our cutting-edge simulators. 
-              From rocket launches to deep space adventures, your cosmic journey starts here.
+              Trăiește emoția explorării spațiale cu simulatoarele noastre de ultimă generație. 
+              De la lansări de rachete până la aventuri în spațiul îndepărtat, călătoria ta cosmică începe aici.
             </p>
             <div style={{ display: 'flex', gap: '16px', marginTop: '40px' }}>
               <button className="btn-primary">
-                Book Your Experience
+                Rezervă Acum
                 <ArrowRight size={20} />
               </button>
               <button className="btn-secondary">
-                Learn More
+                Află mai multe
               </button>
             </div>
           </div>
@@ -126,9 +126,9 @@ const HomePage = () => {
       <section id="simulators" className="section-padding">
         <div className="container-custom">
           <div className="text-center" style={{ marginBottom: '60px' }}>
-            <h2 className="display-large">Our Space Simulators</h2>
+            <h2 className="display-large">Simulatoarele noastre</h2>
             <p className="body-medium" style={{ marginTop: '16px', color: 'rgba(255, 255, 255, 0.85)' }}>
-              State-of-the-art technology meets immersive space exploration
+              Tehnologia de ultimă generație se îmbină cu explorarea spațială captivantă
             </p>
           </div>
 
@@ -138,16 +138,16 @@ const HomePage = () => {
                 <div className="icon-wrapper">
                   <Rocket size={32} />
                 </div>
-                <CardTitle className="heading-2">Take-Off Simulation</CardTitle>
+                <CardTitle className="heading-2">Simulare de decolare</CardTitle>
                 <CardDescription className="body-medium">
-                  Experience the raw power and intensity of a rocket launch
+                  Experimentați puterea brută și intensitatea lansării unei rachete
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="body-small" style={{ color: 'rgba(255, 255, 255, 0.85)' }}>
-                  Feel the G-forces as you blast off from Earth's surface. Our advanced motion platform 
-                  recreates every vibration and acceleration of a real space launch. Perfect for first-time 
-                  space enthusiasts and thrill-seekers alike.
+                  Închide ochii și imaginează-ți cum Pământul se îndepărtează sub tine.
+                  Fiecare vibrație, fiecare accelerație — recreate cu precizie în simulatorul nostru.
+                  O călătorie între știință și senzație, pentru visători și exploratori deopotrivă.
                 </p>
               </CardContent>
             </Card>
@@ -157,16 +157,16 @@ const HomePage = () => {
                 <div className="icon-wrapper">
                   <Globe size={32} />
                 </div>
-                <CardTitle className="heading-2">Space Exploration</CardTitle>
+                <CardTitle className="heading-2">Explorarea Spațiului</CardTitle>
                 <CardDescription className="body-medium">
-                  Navigate through galaxies and discover distant worlds
+                  Călătorește printre galaxii și descoperă lumi îndepărtate.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="body-small" style={{ color: 'rgba(255, 255, 255, 0.85)' }}>
-                  Take control of your own spacecraft and explore the cosmos. Visit Mars, Jupiter's moons, 
-                  or venture to distant star systems. Our photorealistic graphics and accurate physics 
-                  engine provide an authentic space travel experience.
+                  Preia controlul navei tale și explorează cosmosul. 
+                  Vizitează Marte, lunile lui Jupiter sau alte sisteme stelare îndepărtate, 
+                  cu grafică realistă și fizică precisă pentru o experiență autentică de călătorie spațială.
                 </p>
               </CardContent>
             </Card>
@@ -178,76 +178,76 @@ const HomePage = () => {
       <section id="pricing" className="section-padding" style={{ background: '#121212' }}>
         <div className="container-custom">
           <div className="text-center" style={{ marginBottom: '60px' }}>
-            <h2 className="display-large">Choose Your Adventure</h2>
+            <h2 className="display-large">Alege experiența</h2>
             <p className="body-medium" style={{ marginTop: '16px', color: 'rgba(255, 255, 255, 0.85)' }}>
-              Select the perfect experience for your cosmic journey
+              Alege experiența ideală pentru călătoria ta cosmică.
             </p>
           </div>
 
           <div className="pricing-grid">
             <Card className="pricing-card">
               <CardHeader>
-                <CardTitle className="heading-1">Basic Take-Off</CardTitle>
+                <CardTitle className="heading-1">Decolare de bază</CardTitle>
                 <div className="price-tag">
                   <span className="price-amount">€30</span>
-                  <span className="price-period">per person</span>
+                  <span className="price-period">de persoană</span>
                 </div>
               </CardHeader>
               <CardContent>
                 <ul className="feature-list">
-                  <li><Star size={16} /> 15-minute launch simulation</li>
-                  <li><Star size={16} /> Basic cockpit controls</li>
-                  <li><Star size={16} /> Earth orbit experience</li>
-                  <li><Star size={16} /> Souvenir photo</li>
+                  <li><Star size={16} /> Simulare de lansare de 15 minute</li>
+                  <li><Star size={16} /> Controale de bază ale cabinei</li>
+                  <li><Star size={16} /> Experiență în orbita Pământului</li>
+                  <li><Star size={16} /> Fotografie suvenir</li>
                 </ul>
                 <button className="btn-primary" style={{ width: '100%', marginTop: '24px' }}>
-                  Book Now
+                  Rezervă Acum
                 </button>
               </CardContent>
             </Card>
 
             <Card className="pricing-card featured-card">
-              <div className="featured-badge">Most Popular</div>
+              <div className="featured-badge">Cel mai popular</div>
               <CardHeader>
-                <CardTitle className="heading-1">Advanced Space Explorer</CardTitle>
+                <CardTitle className="heading-1">Explorator spațial avansat</CardTitle>
                 <div className="price-tag">
                   <span className="price-amount">€75</span>
-                  <span className="price-period">per person</span>
+                  <span className="price-period">de persoană</span>
                 </div>
               </CardHeader>
               <CardContent>
                 <ul className="feature-list">
-                  <li><Star size={16} /> 45-minute full experience</li>
-                  <li><Star size={16} /> Advanced spacecraft controls</li>
-                  <li><Star size={16} /> Visit Moon & Mars</li>
-                  <li><Star size={16} /> Multiple scenarios</li>
-                  <li><Star size={16} /> HD video recording</li>
+                  <li><Star size={16} /> Experiență completă de 45 de minute</li>
+                  <li><Star size={16} /> Controale avansate ale navei spațiale</li>
+                  <li><Star size={16} /> Vizitează Luna și Marte</li>
+                  <li><Star size={16} /> Scenarii Multiple</li>
+                  <li><Star size={16} /> Înregistrare video HD</li>
                 </ul>
                 <button className="btn-primary" style={{ width: '100%', marginTop: '24px' }}>
-                  Book Now
+                  Rezervă Acum
                 </button>
               </CardContent>
             </Card>
 
             <Card className="pricing-card">
               <CardHeader>
-                <CardTitle className="heading-1">Premium Package</CardTitle>
+                <CardTitle className="heading-1">Pachet Premium</CardTitle>
                 <div className="price-tag">
                   <span className="price-amount">€100</span>
-                  <span className="price-period">per person</span>
+                  <span className="price-period">de persoana</span>
                 </div>
               </CardHeader>
               <CardContent>
                 <ul className="feature-list">
-                  <li><Star size={16} /> 90-minute epic journey</li>
-                  <li><Star size={16} /> Professional pilot mode</li>
-                  <li><Star size={16} /> Deep space exploration</li>
-                  <li><Star size={16} /> All scenarios unlocked</li>
-                  <li><Star size={16} /> 4K video & photos</li>
-                  <li><Star size={16} /> Certificate of completion</li>
+                  <li><Star size={16} /> Călătorie epică de 90 de minute</li>
+                  <li><Star size={16} /> Mod pilot profesionist</li>
+                  <li><Star size={16} /> Explorare a spațiului îndepărtat</li>
+                  <li><Star size={16} /> Toate scenariile deblocate</li>
+                  <li><Star size={16} /> Video și fotografii 4K</li>
+                  <li><Star size={16} /> Certificat de participare</li>
                 </ul>
                 <button className="btn-primary" style={{ width: '100%', marginTop: '24px' }}>
-                  Book Now
+                  Rezervă Acum
                 </button>
               </CardContent>
             </Card>
@@ -259,9 +259,9 @@ const HomePage = () => {
       <section id="media" className="section-padding">
         <div className="container-custom">
           <div className="text-center" style={{ marginBottom: '60px' }}>
-            <h2 className="display-large">Experience Gallery</h2>
+            <h2 className="display-large">Galerie Experiențe</h2>
             <p className="body-medium" style={{ marginTop: '16px', color: 'rgba(255, 255, 255, 0.85)' }}>
-              See what awaits you in our simulators
+              Descoperă ce te așteaptă în simulatoarele noastre
             </p>
           </div>
 
@@ -283,9 +283,9 @@ const HomePage = () => {
       <section id="reviews" className="section-padding" style={{ background: '#121212' }}>
         <div className="container-custom">
           <div className="text-center" style={{ marginBottom: '60px' }}>
-            <h2 className="display-large">What Our Explorers Say</h2>
+            <h2 className="display-large">Ce Spun Exploratorii Noștri</h2>
             <p className="body-medium" style={{ marginTop: '16px', color: 'rgba(255, 255, 255, 0.85)' }}>
-              Real experiences from real space enthusiasts
+              Experiențe reale de la pasionați adevărați de spațiu
             </p>
           </div>
 
@@ -320,21 +320,21 @@ const HomePage = () => {
       <section className="section-padding">
         <div className="container-custom">
           <div className="newsletter-box">
-            <h2 className="heading-1">Stay Connected to the Cosmos</h2>
+            <h2 className="heading-1">Rămâi conectat la cosmos</h2>
             <p className="body-medium" style={{ marginTop: '16px', color: 'rgba(255, 255, 255, 0.85)' }}>
-              Subscribe to receive updates, special offers, and space news
+              Abonează-te pentru a primi noutăți, oferte speciale și știri din domeniul spațial
             </p>
             <form onSubmit={handleNewsletterSubmit} className="newsletter-form">
               <Input
                 type="email"
-                placeholder="Enter your email"
+                placeholder="Introduce-ți email-ul"
                 value={newsletterEmail}
                 onChange={(e) => setNewsletterEmail(e.target.value)}
                 required
                 className="newsletter-input"
               />
               <button type="submit" className="btn-primary" disabled={isSubmittingNewsletter}>
-                {isSubmittingNewsletter ? 'Subscribing...' : 'Subscribe'}
+                {isSubmittingNewsletter ? 'Abonare...' : 'Abonează-te'}
                 <Send size={20} />
               </button>
             </form>
@@ -346,9 +346,9 @@ const HomePage = () => {
       <section id="contact" className="section-padding" style={{ background: '#121212' }}>
         <div className="container-custom">
           <div className="text-center" style={{ marginBottom: '60px' }}>
-            <h2 className="display-large">Get In Touch</h2>
+            <h2 className="display-large">Ia legătura</h2>
             <p className="body-medium" style={{ marginTop: '16px', color: 'rgba(255, 255, 255, 0.85)' }}>
-              Ready to start your space adventure? Contact us today
+              Gata să începi aventura spațială? Contactează-ne azi.
             </p>
           </div>
 
@@ -359,7 +359,7 @@ const HomePage = () => {
                   <MapPin size={24} />
                 </div>
                 <div>
-                  <h3 className="heading-3">Address</h3>
+                  <h3 className="heading-3">Adresă</h3>
                   <p className="body-medium" style={{ color: 'rgba(255, 255, 255, 0.85)' }}>
                     {contactInfo.address}
                   </p>
@@ -371,7 +371,7 @@ const HomePage = () => {
                   <Phone size={24} />
                 </div>
                 <div>
-                  <h3 className="heading-3">Phone</h3>
+                  <h3 className="heading-3">Telefon</h3>
                   <p className="body-medium" style={{ color: 'rgba(255, 255, 255, 0.85)' }}>
                     {contactInfo.phone}
                   </p>
@@ -395,10 +395,11 @@ const HomePage = () => {
                   <Clock size={24} />
                 </div>
                 <div>
-                  <h3 className="heading-3">Operating Hours</h3>
+                  <h3 className="heading-3">Program de Funcționare</h3>
                   <p className="body-medium" style={{ color: 'rgba(255, 255, 255, 0.85)' }}>
                     {contactInfo.hours.weekdays}<br />
-                    {contactInfo.hours.weekend}
+                    {contactInfo.hours.saturday}<br />
+                    {contactInfo.hours.sunday}
                   </p>
                 </div>
               </div>
@@ -406,19 +407,30 @@ const HomePage = () => {
 
             <Card className="contact-form-card">
               <CardHeader>
-                <CardTitle className="heading-2">Send us a message</CardTitle>
+                <CardTitle className="heading-2">Trimite-ne un mesaj</CardTitle>
               </CardHeader>
               <CardContent>
                 <form onSubmit={handleContactSubmit} className="contact-form">
                   <div className="form-group">
-                    <label className="body-medium">Name</label>
+                    <label className="body-medium">Nume</label>
                     <Input
                       type="text"
                       name="name"
                       value={contactForm.name}
                       onChange={handleInputChange}
                       required
-                      placeholder="Your name"
+                      placeholder="Numele tău"
+                    />
+                  </div>
+                  <div className="form-group">
+                    <label className="body-medium">Prenume</label>
+                    <Input
+                      type="text"
+                      name="surname"
+                      value={contactForm.surname}
+                      onChange={handleInputChange}
+                      required
+                      placeholder="Prenumele tău"
                     />
                   </div>
                   <div className="form-group">
@@ -429,22 +441,22 @@ const HomePage = () => {
                       value={contactForm.email}
                       onChange={handleInputChange}
                       required
-                      placeholder="your@email.com"
+                      placeholder="exemplu@gmail.com"
                     />
                   </div>
                   <div className="form-group">
-                    <label className="body-medium">Message</label>
+                    <label className="body-medium">Mesaj</label>
                     <Textarea
                       name="message"
                       value={contactForm.message}
                       onChange={handleInputChange}
                       required
-                      placeholder="Tell us about your space travel dreams..."
+                      placeholder="Povestește-ne despre visurile tale de călătorie spațială..."
                       rows={5}
                     />
                   </div>
                   <button type="submit" className="btn-primary" style={{ width: '100%' }} disabled={isSubmittingContact}>
-                    {isSubmittingContact ? 'Sending...' : 'Send Message'}
+                    {isSubmittingContact ? 'Se Trimite...' : 'Trimite Mesajul'}
                     <Send size={20} />
                   </button>
                 </form>
