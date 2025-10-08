@@ -106,6 +106,81 @@ async def get_status_checks():
     
     return status_checks
 
+# Contact Form Endpoint
+@api_router.post("/contact")
+async def create_contact_message(input: ContactMessageCreate):
+    try:
+        contact_dict = input.model_dump()
+        contact_obj = ContactMessage(**contact_dict)
+        
+        # Convert to dict and serialize datetime
+        doc = contact_obj.model_dump()
+        doc['created_at'] = doc['created_at'].isoformat()
+        
+        await db.contact_messages.insert_one(doc)
+        
+        logger.info(f"Contact message received from {contact_obj.email}")
+        
+        return {
+            "success": True,
+            "message": "Message sent successfully. We'll get back to you soon!",
+            "id": contact_obj.id
+        }
+    except Exception as e:
+        logger.error(f"Error saving contact message: {str(e)}")
+        raise HTTPException(status_code=500, detail="Failed to send message")
+
+# Newsletter Subscription Endpoint
+@api_router.post("/newsletter/subscribe")
+async def subscribe_newsletter(input: NewsletterSubscriberCreate):
+    try:
+        # Check if email already exists
+        existing = await db.newsletter_subscribers.find_one(
+            {"email": input.email},
+            {"_id": 0}
+        )
+        
+        if existing:
+            return {
+                "success": False,
+                "message": "This email is already subscribed to our newsletter!"
+            }
+        
+        subscriber_dict = input.model_dump()
+        subscriber_obj = NewsletterSubscriber(**subscriber_dict)
+        
+        # Convert to dict and serialize datetime
+        doc = subscriber_obj.model_dump()
+        doc['subscribed_at'] = doc['subscribed_at'].isoformat()
+        
+        await db.newsletter_subscribers.insert_one(doc)
+        
+        logger.info(f"New newsletter subscriber: {subscriber_obj.email}")
+        
+        return {
+            "success": True,
+            "message": "Successfully subscribed to newsletter!"
+        }
+    except Exception as e:
+        logger.error(f"Error subscribing to newsletter: {str(e)}")
+        raise HTTPException(status_code=500, detail="Failed to subscribe")
+
+# Get all contact messages (for admin use)
+@api_router.get("/contact/messages")
+async def get_contact_messages():
+    try:
+        messages = await db.contact_messages.find({}, {"_id": 0}).sort("created_at", -1).to_list(1000)
+        
+        # Convert ISO string timestamps back to datetime objects
+        for msg in messages:
+            if isinstance(msg['created_at'], str):
+                msg['created_at'] = datetime.fromisoformat(msg['created_at'])
+        
+        return {"success": True, "messages": messages}
+    except Exception as e:
+        logger.error(f"Error fetching contact messages: {str(e)}")
+        raise HTTPException(status_code=500, detail="Failed to fetch messages")
+
 # Include the router in the main app
 app.include_router(api_router)
 
