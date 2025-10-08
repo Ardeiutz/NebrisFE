@@ -443,8 +443,8 @@ const HomePage = () => {
                       rows={5}
                     />
                   </div>
-                  <button type="submit" className="btn-primary" style={{ width: '100%' }}>
-                    Send Message
+                  <button type="submit" className="btn-primary" style={{ width: '100%' }} disabled={isSubmittingContact}>
+                    {isSubmittingContact ? 'Sending...' : 'Send Message'}
                     <Send size={20} />
                   </button>
                 </form>
